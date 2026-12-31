@@ -1,0 +1,6 @@
+streamlit
+langchain
+ollama
+langchain-core
+langchain_ollama
+langchain-text-splitters
